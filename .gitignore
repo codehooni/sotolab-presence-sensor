@@ -1,3 +1,17 @@
-build/
-sdkconfig.old
-.vscode/
+# ESP-IDF and Python build/cache output
+**/build/
+**/sdkconfig.old
+**/.vscode/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local secrets and credentials
+**/secrets.h
+.env
+.env.*
+!.env.example
+
+# Raw recordings reveal when the home is empty; keep them local
+data/raw/*/
